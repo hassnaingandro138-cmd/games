@@ -1,0 +1,6 @@
+{
+  "name": "EXTREME HORIZON",
+  "description": "An open-world 3D racing game featuring 16 detailed vehicles, 5 interconnected biomes, dynamic weather and day-night cycles, realistic physics, AI opponents, and a full 3D customization garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
